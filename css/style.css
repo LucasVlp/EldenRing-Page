@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    overflow: hidden;
+    font-family: 'Montserrat', sans-serif;
+    color: #f0f0f0;
+    background: radial-gradient(circle at 30% 50%, #0d0d16, #05050a 80%);
+  }
+  
+  .navbar {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
+    z-index: 10;
+    background: rgba(10, 10, 20, 0.3);
+    backdrop-filter: blur(8px);
+  }
+  
+  .navbar .logo {
+    font-family: 'Cinzel', serif;
+    font-size: 1.5rem;
+    color: #d2b48c;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px rgba(255,215,160,0.6);
+  }
+  
+  .navbar nav a {
+    color: #cfd8ff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+    transition: 0.3s;
+  }
+  
+  .navbar nav a:hover {
+    color: #82b8ff;
+    text-shadow: 0 0 10px #82b8ff;
+  }
+  
+  .hero {
+    height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+  }
+  
+  .hero .overlay {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 70% 50%, rgba(90,90,150,0.15), rgba(0,0,0,0.9));
+    z-index: 1;
+  }
+  
+  .hero-content {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 80%;
+    z-index: 2;
+  }
+  
+  .text {
+    flex: 1;
+    max-width: 600px;
+    z-index: 3;
+    animation: fadeInLeft 2s ease-out;
+  }
+  
+  .title {
+    font-family: 'Cinzel', serif;
+    font-size: 4rem;
+    letter-spacing: 3px;
+    color: #d2b48c;
+    text-shadow: 0 0 25px rgba(255,215,160,0.8);
+  }
+  
+  .subtitle {
+    font-family: 'Cinzel', serif;
+    font-size: 3rem;
+    color: #82b8ff;
+    margin-bottom: 25px;
+    text-shadow: 0 0 30px rgba(130,184,255,0.8);
+  }
+  
+  .tagline {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #cfd8ff;
+    margin-bottom: 40px;
+  }
+  
+  .btn {
+    background: linear-gradient(90deg, #4169e1, #8a2be2);
+    color: white;
+    padding: 14px 38px;
+    border-radius: 35px;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 1px;
+    box-shadow: 0 0 25px rgba(100,149,237,0.6);
+    transition: 0.3s ease;
+  }
+  
+  .btn:hover {
+    background: linear-gradient(90deg, #8a2be2, #4169e1);
+    box-shadow: 0 0 35px rgba(130,184,255,1);
+    transform: scale(1.05);
+  }
+  
+  .image-container {
+    flex: 1;
+    text-align: right;
+    animation: fadeInRight 2.5s ease-out;
+  }
+  
+  .image-container img {
+    width: 90%;
+    max-width: 700px;
+    border-radius: 10px;
+    box-shadow: 0 0 60px rgba(130,184,255,0.4);
+    transition: transform 0.6s ease;
+  }
+  
+  .image-container img:hover {
+    transform: scale(1.03);
+  }
+  
+  #particles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+  }
+  
+  footer {
+    position: absolute;
+    bottom: 15px;
+    width: 100%;
+    text-align: center;
+    font-size: 0.8rem;
+    color: #999;
+  }
+  
+  @keyframes fadeInLeft {
+    from { opacity: 0; transform: translateX(-40px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  
+  @keyframes fadeInRight {
+    from { opacity: 0; transform: translateX(40px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  
